@@ -2,11 +2,11 @@ Hi there 👋, I'm Truong Khanh Cuong :taurus:
 
 - Senior Automation Tester from Hanoi, Vietnam
 
-- :office: I’m currently working as **Senior QA Automation** at **Niteco Vietnam**
+- :office: I’m currently working as **Senior QA Automation** at **NAB**
 
 - :email: How to reach me **khanhcuong.hanu@gmail.com**
 
-- :page_with_curl: This is where I share my knowledge **https://kclearncode.com**
+- :page_with_curl: This is where I share my knowledge **https://kclearncode.khanhcuong-hanu.workers.dev/**
 
 ---
 <h3 align="left">Connect with me:</h3>
