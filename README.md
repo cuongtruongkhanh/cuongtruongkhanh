@@ -4,7 +4,7 @@
 
 I am a quality engineer with over 10 years of software testing experience across banking, e-commerce, and gaming. I design automation frameworks, build reliable UI and API tests, and help teams improve software quality through test strategy, code reviews, and coaching.
 
-[Blog](https://kclearncode.khanhcuong-hanu.workers.dev/) · [LinkedIn](https://www.linkedin.com/in/truong-khanh-cuong-49695579/) · [Email](mailto:khanhcuong.hanu@gmail.com) · [Facebook](https://fb.com/aloem.laai)
+[Blog](https://kclearncode.khanhcuong-hanu.workers.dev/) · [LinkedIn](https://www.linkedin.com/in/truong-khanh-cuong-49695579/) · [Email](mailto:khanhcuong.hanu@gmail.com) · [Facebook](https://www.facebook.com/truongkhanhcuong)
 
 ## What I work on
 
