@@ -1,24 +1,90 @@
-Hi there 👋, I'm Truong Khanh Cuong :taurus:
+﻿# Hi there, I'm Truong Khanh Cuong 👋
 
-- Senior Automation Tester from Hanoi, Vietnam
+**Senior Automation QE at National Australia Bank (NAB) · Hanoi, Vietnam**
 
-- :office: I’m currently working as **Senior QA Automation** at **NAB**
+I am a quality engineer with over 10 years of software testing experience across banking, e-commerce, and gaming. I design automation frameworks, build reliable UI and API tests, and help teams improve software quality through test strategy, code reviews, and coaching.
 
-- :email: How to reach me **khanhcuong.hanu@gmail.com**
+[Blog](https://kclearncode.khanhcuong-hanu.workers.dev/) · [LinkedIn](https://www.linkedin.com/in/truong-khanh-cuong-49695579/) · [Email](mailto:khanhcuong.hanu@gmail.com) · [Facebook](https://fb.com/aloem.laai)
 
-- :page_with_curl: This is where I share my knowledge **https://kclearncode.khanhcuong-hanu.workers.dev/**
+## What I work on
+
+- **UI and API automation:** Playwright and TypeScript tests for NAB Connect.
+- **Microservice testing:** WebdriverIO and Mocha tests for backend services.
+- **Continuous testing:** Jenkins pipelines across ST and SIT environments, failure analysis, flaky test fixes, test data maintenance, and Allure reporting.
+- **Test engineering:** Automation framework design, regression and smoke testing, and automation code reviews.
+- **Performance testing:** Web performance benchmarking and load testing for capacity planning.
+- **Team development:** Test strategy, mentoring, and coaching engineers.
+
+## Languages and tools
+
+| Area | Technologies and practices |
+| --- | --- |
+| Programming | Java, JavaScript, TypeScript, C# |
+| Test automation | Playwright, Selenium, WebdriverIO, Mocha, Page Object Model |
+| BDD | Cucumber, SpecFlow |
+| API testing | Postman, Playwright |
+| Performance and monitoring | JMeter, k6, Grafana |
+| CI and build tools | Jenkins, TeamCity, GitLab, Maven, Gradle, Docker |
+| Cloud testing | Sauce Labs, BrowserStack |
+| Databases and queries | SQL, MySQL, PostgreSQL |
+| Test management | Jira, CodeBeamer, TestRail |
+| Ways of working | Agile/Scrum, V-Model |
+| Development environments | IntelliJ IDEA, Eclipse, Visual Studio Code |
+| AI tools | Cursor, Codex, Claude, Devin |
+
+## Experience
+
+### National Australia Bank (NAB) · Senior Automation QE
+**Apr 2025 - Present**
+
+- Design, implement, and maintain automated regression suites for NAB Connect.
+- Build UI and API tests with Playwright and TypeScript, and microservice tests with WebdriverIO and Mocha.
+- Run suites through Jenkins across ST and SIT environments; investigate failures, fix flaky tests and test data, and maintain Allure reports.
+- Review automation pull requests against team standards.
+
+### Niteco · Senior Automation QE
+**Mar 2023 - Mar 2025**
+
+- Designed and implemented automation frameworks for a Swedish customer's e-commerce website.
+- Built and maintained automated tests, including regression and smoke suites.
+- Measured web performance, including FCP, LCP, CLS, and uptime/downtime, and ran load tests for capacity planning.
+
+### LG DCV · Test Leader
+**May 2016 - Mar 2023**
+
+- Designed and implemented automation frameworks for HRM and LG Shop web applications.
+- Defined test scope, approach, and strategy; reviewed, analyzed, and tracked project issues.
+- Coached and trained team members.
+
+### FPT Software · Test Leader
+**Jan 2014 - May 2016**
+
+- Designed automation frameworks for functional UI testing and maintained automated test scripts.
+- Analyzed requirements and designed and reviewed test scenarios, test cases, and exploratory tests.
+- Coached and trained team members.
+
+### Gameloft · Senior QE
+**Feb 2012 - Jan 2014**
+
+- Performed manual testing, analyzed requirements, and designed and reviewed test scenarios and checklists.
+- Executed tests and coached junior team members.
+
+## Certifications and recognition
+
+- **ISTQB Advanced Level:** Test Management and Test Analyst
+- **ISTQB Foundation Level**
+- **IELTS:** 6.0
+- **LG's Most Contribution** — 2018
+- **Best Employee** — 2015
+
+## Education
+
+**Bachelor of Information Technology** · Hanoi University · 2008 - 2012
+
+## Knowledge sharing
+
+I share my knowledge on [KC Learn Code](https://kclearncode.khanhcuong-hanu.workers.dev/).
 
 ---
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://www.linkedin.com/in/truong-khanh-cuong-49695579/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="truong khanh cuong" height="30" width="40" /></a>
-<a href="https://fb.com/aloem.laai" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="aloem.laai" height="30" width="40" /></a>
-</p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://www.selenium.dev" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/detain/svg-logos/780f25886640cef088af994181646db2f6b1a3f8/svg/selenium-logo.svg" alt="selenium" width="40" height="40"/> </a> </p>
-
----
-Let start counting my [profile view](https://github.com/antonkomarev/github-profile-views-counter).
-
-![](https://komarev.com/ghpvc/?username=cuongtruongkhanh&label=PROFILE+VIEWS)
+![Profile views](https://komarev.com/ghpvc/?username=cuongtruongkhanh&label=PROFILE+VIEWS)
